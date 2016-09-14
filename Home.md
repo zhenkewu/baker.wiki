@@ -1,5 +1,5 @@
 
-A google document with an overall strategic vision is [Zhenke's overview.](https://drive.google.com/open?id=163_B8owojulBmZzGhqYJreWNsjkTbbCM6LTGLU-xbR4).  Write to Vince if you have access issues.
+A google document with an overall strategic vision is [Zhenke's overview](https://drive.google.com/open?id=163_B8owojulBmZzGhqYJreWNsjkTbbCM6LTGLU-xbR4).  Write to Vince if you have access issues.
 
 Pneumonia data in a public version -- we should have a node in this repo that has a .rda or some
 readily parsable text for this data structure
