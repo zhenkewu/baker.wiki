@@ -1,5 +1,6 @@
+A scanned document of Yates' formalization of [modeling strategy is available](https://drive.google.com/open?id=0B5HGTlNkLUZOWXVUbVg0Mi1KeXZxQ0NrT3BHZ2RoRDUtQTBR).
 
-A google document with an overall strategic vision is [Zhenke's overview](https://drive.google.com/open?id=163_B8owojulBmZzGhqYJreWNsjkTbbCM6LTGLU-xbR4).  Write to Vince if you have access issues.
+A google document with an overall strategic software vision is [Zhenke's overview](https://drive.google.com/open?id=163_B8owojulBmZzGhqYJreWNsjkTbbCM6LTGLU-xbR4).  Write to Vince if you have access issues.
 
 Pneumonia data in a public version -- we should have a node in this repo that has a .rda or some
 readily parsable text for this data structure
